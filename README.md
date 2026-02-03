@@ -21,7 +21,7 @@ A FastAPI-based REST API for managing addresses with automatic geocoding and dis
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone [<repository-url>](https://github.com/Dkravi93/Esvantage.git)
 cd address_book
 ```
 
